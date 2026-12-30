@@ -9,10 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
 <style>
-/* ══════════════════════════════════════
-   DESIGN SYSTEM — Dark Editorial
-   DB Consulting × Portfolio Pessoal
-   ══════════════════════════════════════ */
+/* Portfólio de Diórger Bretas — refinamento editorial inspirado no
+   Unslop, de Damir Sokolovsky. https://github.com/heydamir/unslop
+   Unslop: CC BY 4.0. */
 :root{
   --bg:      #050810;
   --bg2:     #090D1A;
@@ -463,6 +462,138 @@ footer a:hover{color:var(--blue-l)}
   .tl-body{padding-left:20px;padding-top:8px}
   .hero-title{font-size:2rem}
 }
+
+/* Unslop — sistema de apresentação refinado, mantendo Fraunces, DM Sans e azul. */
+:root{
+  --bg:#0b0d14;--bg2:#07080d;--bg3:#11141c;
+  --panel:#11141c;--panel2:#1a1e28;
+  --border:rgba(238,240,245,.09);--border2:rgba(238,240,245,.16);
+  --white:#eef0f5;--light:#b8c0cf;--muted:#929bac;--dim:#7e8799;
+  --blue:#3d7bff;--blue-d:#2755ad;--blue-l:#9bbdff;
+  --green:#65c9a0;--amber:#e5bb73;--ease:cubic-bezier(.22,1,.36,1);
+  --nav-w:264px;
+}
+body{color:var(--light);line-height:1.65}
+.avatar-ring{width:80px;height:80px;padding:2px;background:var(--panel2);border:1px solid var(--border2);margin-bottom:16px}
+.profile-name{font-size:18px;font-weight:500;margin-bottom:8px}
+.profile-role{font-family:var(--sans);font-size:12px;letter-spacing:0;line-height:1.5;color:var(--muted)}
+.sidebar-profile{padding:32px 24px 24px}
+.sidebar-nav{padding:20px 12px}
+.sidebar-footer{padding:16px 24px}
+.nav-section-label{font-family:var(--sans);font-size:12px;letter-spacing:0;text-transform:none;margin-top:24px;color:var(--dim)}
+.nav-link{padding:8px 12px;min-height:36px;border-radius:8px;font-size:14px;font-weight:400;transition:background-color .16s ease,color .16s ease}
+.nav-link:hover,.nav-link.active{background:var(--panel2);color:var(--white)}
+.nav-link.active::before{width:2px;top:9px;bottom:9px;height:auto;transform:none}
+.nav-link svg,.soc-btn svg{width:16px;height:16px}
+.nav-link.active svg{color:var(--light)}
+.soc-btn{width:36px;height:36px;background:transparent;transition:border-color .16s ease,color .16s ease}
+.soc-btn:hover{background:transparent;border-color:var(--border2)}
+.live-chip{font-family:var(--sans);font-size:12px;letter-spacing:0;padding:0;border:0;background:transparent;color:var(--muted);margin-top:12px}
+.live-dot{width:6px;height:6px;animation:none;background:var(--green)}
+.hero-banner{padding:80px 64px;background:var(--bg);min-height:600px}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(280px,.88fr);gap:64px;align-items:center;max-width:1280px;margin:0 auto}
+.hero-inner{max-width:660px}
+.hero-pre{font-family:var(--mono);font-size:12px;letter-spacing:0;text-transform:none;margin-bottom:24px;color:var(--muted);gap:12px}
+.hero-pre::before{content:'';width:24px;height:2px;background:var(--blue);opacity:.8}
+.hero-title{font-size:clamp(40px,4.4vw,68px);font-weight:500;line-height:1.08;letter-spacing:-.025em;margin-bottom:24px;text-wrap:balance}
+.hero-accent{color:var(--blue-l)}
+.hero-desc{font-size:16px;line-height:1.7;max-width:560px;margin-bottom:32px;color:var(--light);font-weight:400}
+.hero-rule,.hero-grid-bg,.hero-glow,.typed-wrap,.typed-cursor{display:none}
+.hero-portrait{position:relative;align-self:stretch;min-height:460px;margin:0;overflow:hidden;border-radius:14px;border:1px solid var(--border);background:var(--bg2)}
+.hero-portrait img{width:100%;height:100%;min-height:460px;object-fit:cover;object-position:center 22%;filter:saturate(.85)}
+.hero-portrait figcaption{position:absolute;bottom:16px;left:16px;right:16px;padding:12px 16px;border-radius:8px;background:rgba(7,8,13,.9);border:1px solid rgba(238,240,245,.1);font-size:12px;line-height:1.5;color:var(--light)}
+.section{padding:72px 64px}
+.section-pre{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;margin-bottom:12px;color:var(--dim);gap:12px}
+.section-pre::before{content:'';width:16px;height:1px;background:var(--blue);opacity:.8}
+.section-title{font-size:clamp(28px,3vw,38px);font-weight:500;line-height:1.2;letter-spacing:-.02em;margin-bottom:12px}
+.section-sub{font-size:15px;line-height:1.65;font-weight:400;margin-bottom:32px;max-width:620px}
+.sobre-grid{grid-template-columns:minmax(0,1.3fr) minmax(280px,.7fr);gap:40px}
+.sobre-text p{font-size:15px;line-height:1.75;font-weight:400;color:var(--light)}
+.sobre-text p strong{font-weight:500}
+.sobre-stats{gap:12px}
+.stat-box{border-radius:12px;padding:24px;text-align:left}
+.stat-box:hover{border-color:var(--border2)}
+.stat-n{font-size:32px;font-weight:500;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.stat-n em{color:var(--white)}
+.stat-l{font-family:var(--sans);font-size:13px;color:var(--muted);line-height:1.5}
+.tl-item{grid-template-columns:152px minmax(0,1fr)}
+.tl-item::before{left:152px;top:20px;background:var(--border2)}
+.tl-date{font-size:12px;color:var(--dim);padding:16px 24px 16px 0}
+.tl-body{padding:12px 0 40px 28px}
+.tl-body::before{width:8px;height:8px;top:20px;border-color:var(--muted)}
+.tl-item:first-child .tl-body::before{background:var(--blue);border-color:var(--blue)}
+.tl-company{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--blue-l);margin-bottom:8px}
+.tl-title{font-size:21px;font-weight:500;letter-spacing:0;line-height:1.3}
+.tl-desc{font-size:14px;line-height:1.7;font-weight:400;max-width:760px}
+.tl-tags{margin-top:16px;gap:8px}
+.tl-tag,.chip,.sk-tag{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:0;color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:6px;padding:5px 9px}
+.chip.green,.chip.amber{background:transparent;border-color:var(--border);color:var(--muted)}
+.projects-grid{grid-template-columns:repeat(auto-fill,minmax(264px,1fr));gap:16px}
+.proj-card{border-radius:12px;transition:border-color .16s ease,background-color .16s ease}
+.proj-card::after,.proj-card:hover::after{display:none}
+.proj-card:hover{border-color:var(--border2);background:var(--panel2);transform:none;box-shadow:none}
+.proj-card.featured{border-color:var(--border2)}
+.proj-name{font-size:19px;font-weight:500;letter-spacing:0}
+.proj-desc{font-size:14px;line-height:1.65;font-weight:400}
+.proj-meta{font-size:12px;color:var(--dim);flex-wrap:wrap}
+.proj-link{font-family:var(--sans);font-size:13px;padding:8px 12px;border-radius:8px;transition:color .16s ease,border-color .16s ease}
+.proj-link:hover,.proj-link.demo:hover{color:var(--white);border-color:var(--muted);background:transparent}
+.proj-link.demo{border-color:var(--border2);color:var(--muted)}
+.gh-count{background:transparent;border:none;border-radius:0;font-size:12px;color:var(--muted);padding:0}
+.skill-group{border-radius:12px;padding:24px}
+.skill-group-title{font-family:var(--sans);font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--white);margin-bottom:20px;gap:10px}
+.skill-group-title svg{width:16px;height:16px;color:var(--muted)}
+.skill-list{gap:0}
+.skill-item{padding:12px 0;border-bottom:1px solid var(--border)}
+.skill-item:last-child{border-bottom:0}
+.skill-label{margin-bottom:0}
+.skill-name{font-size:14px;font-weight:400}
+.skill-pct,.skill-bar,.skill-fill{display:none}
+.sk-tag:hover{background:transparent;color:var(--white);border-color:var(--border2)}
+.edu-card,.contact-card{border-radius:12px;padding:24px;transition:border-color .16s ease}
+.edu-card:hover,.contact-card:hover{border-color:var(--border2);transform:none}
+.edu-icon,.contact-ico{background:var(--panel2);border-color:var(--border);color:var(--muted)}
+.edu-degree{font-size:19px;font-weight:500;letter-spacing:0}
+.edu-inst{font-family:var(--sans);font-size:13px;color:var(--muted)}
+.edu-period{font-size:12px;color:var(--dim)}
+.contact-lbl{font-family:var(--sans);font-size:12px;letter-spacing:0;text-transform:none}
+.contact-val{font-size:14px;overflow-wrap:anywhere}
+.btn{min-height:44px;font-size:14px;font-weight:500;padding:10px 20px;border-radius:8px;transition:background-color .16s ease,color .16s ease,border-color .16s ease}
+.btn svg{width:16px;height:16px}
+.btn-primary{background:var(--white);color:var(--bg2);border-color:var(--white);box-shadow:none}
+.btn-primary:hover{background:#dbe0e9;color:var(--bg2);border-color:#dbe0e9;box-shadow:none;transform:none}
+.btn-ghost{color:var(--light)}
+.btn-sm{min-height:36px;padding:7px 16px;font-size:13px}
+.reveal,.reveal.v{opacity:1;transform:none;transition:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue-l);outline-offset:3px}
+@media(max-width:1180px){
+ .hero-banner,.section{padding-left:40px;padding-right:40px}
+ .hero-layout{gap:36px;grid-template-columns:minmax(0,1.1fr) minmax(240px,.9fr)}
+}
+@media(max-width:900px){
+ .hero-banner,.section{padding:56px 24px}
+ .hero-layout{grid-template-columns:minmax(0,1fr) minmax(230px,.75fr);gap:24px}
+ .hero-portrait,.hero-portrait img{min-height:360px}
+}
+@media(max-width:680px){
+ .hero-layout{grid-template-columns:1fr;gap:32px}
+ .hero-title{font-size:clamp(36px,9vw,48px)}
+ .hero-portrait{min-height:360px;max-height:440px}
+ .hero-portrait img{min-height:360px;max-height:440px;object-position:center 18%}
+ .hero-banner{padding-top:80px}
+ .section{padding-top:56px;padding-bottom:56px}
+ .sobre-grid,.sobre-stats,.skills-grid,.contact-grid{grid-template-columns:1fr}
+ .tl-item{grid-template-columns:1fr}
+ .tl-item::before{left:3px;top:51px}
+ .tl-date{text-align:left;padding:0 0 16px 28px}
+ .tl-body{padding:0 0 32px 28px}
+ .tl-body::before{top:6px;left:3px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
 </style>
 </head>
 <body>
@@ -485,43 +616,43 @@ footer a:hover{color:var(--blue-l)}
   <nav class="sidebar-nav">
     <div class="nav-section-label">Navegação</div>
     <a class="nav-link active" href="#sobre" data-section="sobre">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       Sobre mim
     </a>
     <a class="nav-link" href="#experiencia" data-section="experiencia">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
       Experiência
     </a>
     <a class="nav-link" href="#projetos" data-section="projetos">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
       Projetos
     </a>
     <a class="nav-link" href="#habilidades" data-section="habilidades">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
       Habilidades
     </a>
     <a class="nav-link" href="#educacao" data-section="educacao">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
       Educação
     </a>
     <a class="nav-link" href="#contato" data-section="contato">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
       Contato
     </a>
 
     <div class="nav-section-label">Projetos Principais</div>
 
      <a class="nav-link" href="https://radardanvisa.vercel.app/">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
       Radar D'ANVISA ↗
     </a>
 
     <a class="nav-link" href="https://dbulario.vercel.app/" target="_blank">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
       DBULÁRIO ↗
     </a>
     <a class="nav-link" href="https://registro-de-medicamentos-anvisa.vercel.app/" target="_blank">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
       Dashboard ANVISA ↗
     </a>
  
@@ -530,16 +661,16 @@ footer a:hover{color:var(--blue-l)}
   <div class="sidebar-footer">
     <div class="sidebar-socials">
       <a href="https://github.com/Diorgerb" target="_blank" class="soc-btn" aria-label="GitHub">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
       </a>
       <a href="https://linkedin.com/in/diorgerbretas" target="_blank" class="soc-btn" aria-label="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
       </a>
       <a href="mailto:diorgerb@gmail.com" class="soc-btn" aria-label="Email">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
       </a>
       <a href="https://wa.me/5531997722468" target="_blank" class="soc-btn" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
       </a>
     </div>
   </div>
@@ -557,46 +688,38 @@ footer a:hover{color:var(--blue-l)}
 <main class="main">
 
   <!-- HERO BANNER -->
-  <div class="hero-banner">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-glow"></div>
-    <div class="hero-inner">
-      <div class="hero-pre">portfólio pessoal · 2026</div>
-      <h1 class="hero-title">
-        olá, eu sou o<br>
-        <span class="italic">Diórger</span><span class="period">.</span>
-      </h1>
-      <div class="hero-rule"></div>
-      <p class="hero-desc">
-        <strong>Farmacêutico</strong> pela UFSJ, pós-graduado em <strong>Assuntos Regulatórios</strong> pelo ICTQ e
-        <strong>Desenvolvedor Full Stack</strong> com esperiência em ciência de dados , automação de processos e desenvolvimento de soluções para monitoramento regulatório e automação de tarefas. Uno conhecimento regulatório e tecnologia para criar soluções
-        práticas e de alto impacto para o setor farmacêutico.
-      </p>
-      <div class="hero-btns">
-        <a href="#projetos" class="btn btn-primary">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          Ver Projetos
-        </a>
-        <a href="mailto:diorgerb@gmail.com" class="btn btn-ghost">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          Entre em contato
-        </a>
+  <header class="hero-banner">
+    <div class="hero-layout">
+      <div class="hero-inner">
+        <div class="hero-pre">Diórger Bretas · Portfólio profissional</div>
+        <h1 class="hero-title">Regulatório, dados<br>e software <span class="hero-accent">na prática.</span></h1>
+        <p class="hero-desc">
+          Farmacêutico pela UFSJ e pós-graduado em Assuntos Regulatórios pelo ICTQ.
+          Consultor na AILIKE / BrainLike, desenvolvo análises, automações e ferramentas
+          para transformar informações regulatórias em decisões fundamentadas.
+        </p>
+        <div class="hero-btns">
+          <a href="#projetos" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Ver projetos
+          </a>
+          <a href="#contato" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2-2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Entrar em contato
+          </a>
+        </div>
       </div>
-      <div class="chip-row">
-        <span class="chip">Farmacêutico</span>
-        <span class="chip">Assuntos Regulatórios</span>
-        <span class="chip">Full Stack Dev</span>
-
-        <span class="chip green">Disponível</span>
-        <span class="chip amber">Belo Horizonte · MG</span>
-      </div>
+      <figure class="hero-portrait">
+        <img src="foto.jpeg" alt="Retrato de Diórger Bretas" loading="eager"/>
+        <figcaption>Farmácia · Dados · Desenvolvimento de software</figcaption>
+      </figure>
     </div>
-  </div>
+  </header>
 
   <!-- ══ SOBRE ══ -->
   <section class="section" id="sobre">
     <div class="section-pre">sobre mim</div>
-    <h2 class="section-title">quem sou eu<span class="period">.</span></h2>
+    <h2 class="section-title">Sobre mim</h2>
     <div class="sobre-grid reveal">
       <div class="sobre-text">
         <p>
@@ -625,10 +748,7 @@ footer a:hover{color:var(--blue-l)}
           <div class="stat-n"><em>3</em></div>
           <div class="stat-l">anos de experiência com Assuntos Regulatórios</div>
         </div>
-         <div class="stat-box">
-          <div class="stat-n"><em>100</em>%</div>
-          <div class="stat-l">foco em impacto real para o setor</div>
-        </div>
+
       </div>
     </div>
   </section>
@@ -636,7 +756,7 @@ footer a:hover{color:var(--blue-l)}
   <!-- ══ EXPERIÊNCIA ══ -->
   <section class="section" id="experiencia">
     <div class="section-pre">carreira</div>
-    <h2 class="section-title">experiência profissional<span class="period">.</span></h2>
+    <h2 class="section-title">Experiência profissional</h2>
     <p class="section-sub">Trajetória construída na intersecção entre regulatório farmacêutico e desenvolvimento de software.</p>
     <div class="timeline reveal">
       <div class="tl-item">
@@ -686,11 +806,11 @@ footer a:hover{color:var(--blue-l)}
       <div class="tl-item">
         <div class="tl-date">Set 2020 — Presente</div>
         <div class="tl-body">
-          <div class="tl-company"> · Autonomo</div>
+          <div class="tl-company">Autônomo</div>
           <div class="tl-title">Desenvolvedor Full Stack e Data Advisor</div>
           <p class="tl-desc">Desenvolvimento de softwares e sites, incluindo automação de tarefas com Python, dashboards analíticos, relatórios automatizados e análise de dados. Destaco o DBULÁRIO e o Dashboard de Deferimentos ANVISA, plataformas gratuitas com +300 acessos mensais.</p>
           <div class="tl-tags">
-            <span class="tl-tag">Full Stack</span><span class="tl-tag">Python</span><span class="tl-tag">Automação de tarefas</span><span class="tl-tag"></span><span class="tl-tag">Power BI</span><span class="tl-tag">Data Science</span>
+            <span class="tl-tag">Full Stack</span><span class="tl-tag">Python</span><span class="tl-tag">Automação de tarefas</span><span class="tl-tag">Power BI</span><span class="tl-tag">Data Science</span>
           </div>
         </div>
       </div>
@@ -700,7 +820,7 @@ footer a:hover{color:var(--blue-l)}
   <!-- ══ PROJETOS ══ -->
   <section class="section" id="projetos">
     <div class="section-pre">github</div>
-    <h2 class="section-title">projetos<span class="period">.</span></h2>
+    <h2 class="section-title">Projetos</h2>
     <div class="projects-header">
       <p class="section-sub" style="margin-bottom:0">Repositórios públicos — atualizados direto da API do GitHub.</p>
       <div style="display:flex;align-items:center;gap:12px">
@@ -710,7 +830,7 @@ footer a:hover{color:var(--blue-l)}
         </div>
         <span class="gh-count" id="ghCount" style="display:none">0 repos</span>
         <button class="btn btn-ghost btn-sm btn-mono" id="refreshBtn" onclick="loadRepos(true)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
           Atualizar
         </button>
       </div>
@@ -728,70 +848,70 @@ footer a:hover{color:var(--blue-l)}
   <!-- ══ HABILIDADES ══ -->
   <section class="section" id="habilidades">
     <div class="section-pre">stack técnico</div>
-    <h2 class="section-title">habilidades<span class="period">.</span></h2>
+    <h2 class="section-title">Habilidades</h2>
     <p class="section-sub">Competências técnicas desenvolvidas ao longo de mais de 5 anos combinando regulatório e tecnologia.</p>
     <div class="skills-grid reveal" id="skillsGrid">
       <div class="skill-group">
         <div class="skill-group-title">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
           Linguagens & Frameworks
         </div>
         <div class="skill-list">
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Python</span><span class="skill-pct">90%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+            <div class="skill-label"><span class="skill-name">Python</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">JavaScript / TypeScript</span><span class="skill-pct">82%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="82"></div></div>
+            <div class="skill-label"><span class="skill-name">JavaScript / TypeScript</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">React / Vue.js</span><span class="skill-pct">78%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="78"></div></div>
+            <div class="skill-label"><span class="skill-name">React / Vue.js</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Node.js</span><span class="skill-pct">75%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+            <div class="skill-label"><span class="skill-name">Node.js</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">HTML / CSS</span><span class="skill-pct">88%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+            <div class="skill-label"><span class="skill-name">HTML / CSS</span></div>
+            
           </div>
         </div>
       </div>
 
       <div class="skill-group">
         <div class="skill-group-title">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-           & Automação
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+           Dados & Automação
         </div>
         <div class="skill-list">
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Pandas / NumPy</span><span class="skill-pct">88%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+            <div class="skill-label"><span class="skill-name">Pandas / NumPy</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Power BI</span><span class="skill-pct">80%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+            <div class="skill-label"><span class="skill-name">Power BI</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">SQL (PostgreSQL, MySQL)</span><span class="skill-pct">75%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="75"></div></div>
+            <div class="skill-label"><span class="skill-name">SQL (PostgreSQL, MySQL)</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Web Scraping / Automação</span><span class="skill-pct">85%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="95"></div></div>
+            <div class="skill-label"><span class="skill-name">Web Scraping / Automação</span></div>
+            
           </div>
           <div class="skill-item">
-            <div class="skill-label"><span class="skill-name">Excel Avançado</span><span class="skill-pct">90%</span></div>
-            <div class="skill-bar"><div class="skill-fill" data-pct="90"></div></div>
+            <div class="skill-label"><span class="skill-name">Excel Avançado</span></div>
+            
           </div>
         </div>
       </div>
 
       <div class="skill-group">
         <div class="skill-group-title">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           Regulatório & Farmácia
         </div>
         <div class="skill-tags">
@@ -810,7 +930,7 @@ footer a:hover{color:var(--blue-l)}
 
       <div class="skill-group">
         <div class="skill-group-title">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           Ferramentas & Cloud
         </div>
         <div class="skill-tags">
@@ -831,7 +951,7 @@ footer a:hover{color:var(--blue-l)}
 <!-- ══ EDUCAÇÃO ══ -->
 <section class="section" id="educacao">
   <div class="section-pre">formação</div>
-  <h2 class="section-title">educação<span class="period">.</span></h2>
+  <h2 class="section-title">Educação</h2>
   <p class="section-sub">
     Formação acadêmica que integra Ciências Farmacêuticas, Assuntos Regulatórios e Ciência da Computação.
   </p>
@@ -840,7 +960,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
           <path d="M6 12v5c3 3 9 3 12 0v-5"/>
         </svg>
@@ -854,7 +974,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
           <path d="M6 12v5c3 3 9 3 12 0v-5"/>
         </svg>
@@ -868,7 +988,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
           <path d="M6 12v5c3 3 9 3 12 0v-5"/>
         </svg>
@@ -887,7 +1007,7 @@ footer a:hover{color:var(--blue-l)}
 <!-- ══ DEMAIS CERTIFICAÇÕES ══ -->
 <section class="section" id="certificacoes">
   <div class="section-pre">cursos</div>
-  <h2 class="section-title">demais certificações<span class="period">.</span></h2>
+  <h2 class="section-title">Certificações</h2>
   <p class="section-sub">
     Formação complementar em tecnologia, dados e ferramentas aplicadas à análise e automação de processos.
   </p>
@@ -896,7 +1016,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <rect x="2" y="3" width="20" height="14" rx="2"/>
           <line x1="8" y1="21" x2="16" y2="21"/>
           <line x1="12" y1="17" x2="12" y2="21"/>
@@ -910,7 +1030,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <rect x="2" y="3" width="20" height="14" rx="2"/>
           <line x1="8" y1="21" x2="16" y2="21"/>
           <line x1="12" y1="17" x2="12" y2="21"/>
@@ -924,7 +1044,7 @@ footer a:hover{color:var(--blue-l)}
 
     <div class="edu-card">
       <div class="edu-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <rect x="2" y="3" width="20" height="14" rx="2"/>
           <line x1="8" y1="21" x2="16" y2="21"/>
           <line x1="12" y1="17" x2="12" y2="21"/>
@@ -942,37 +1062,37 @@ footer a:hover{color:var(--blue-l)}
   <!-- ══ CONTATO ══ -->
   <section class="section" id="contato">
     <div class="section-pre">vamos conversar</div>
-    <h2 class="section-title">contato<span class="period">.</span></h2>
+    <h2 class="section-title">Contato</h2>
     <p class="section-sub">Aberto a projetos freelancer, consultorias e oportunidades de colaboração no setor regulatório e de dados.</p>
     <div class="contact-grid reveal">
       <a href="mailto:diorgerb@gmail.com" class="contact-card">
         <div class="contact-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         </div>
         <div><div class="contact-lbl">E-mail</div><div class="contact-val"><span style="color:var(--blue-l)">diorgerb@gmail.com</span></div></div>
       </a>
       <a href="https://wa.me/5531997722468" target="_blank" class="contact-card">
         <div class="contact-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
         </div>
         <div><div class="contact-lbl">WhatsApp</div><div class="contact-val"><span style="color:var(--blue-l)">(31) 99772-2468</span></div></div>
       </a>
       <a href="https://github.com/Diorgerb" target="_blank" class="contact-card">
         <div class="contact-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
         </div>
         <div><div class="contact-lbl">GitHub</div><div class="contact-val"><span style="color:var(--blue-l)">github.com/Diorgerb</span></div></div>
       </a>
       <a href="https://linkedin.com/in/diorgerbretas" target="_blank" class="contact-card">
         <div class="contact-ico">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
         </div>
         <div><div class="contact-lbl">LinkedIn</div><div class="contact-val"><span style="color:var(--blue-l)">linkedin.com/in/diorgerbretas</span></div></div>
       </a>
     </div>
     <div style="text-align:center;margin-top:8px">
       <a href="https://wa.me/5531997722468" target="_blank" class="btn btn-primary" style="display:inline-flex">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 4.27 4.27 2 2 0 0 1 6.08 2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L10.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 23.92 16.4z"/></svg>
         Conversar pelo WhatsApp
       </a>
     </div>
@@ -998,12 +1118,6 @@ hamBtn.addEventListener('click',()=>sidebar.classList.contains('open')?closeMenu
 overlay.addEventListener('click',closeMenu);
 document.querySelectorAll('.nav-link[href^="#"]').forEach(a=>a.addEventListener('click',closeMenu));
 
-/* ══ REVEAL ══ */
-const io=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('v')});
-},{threshold:0.06});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
 /* ══ ACTIVE NAV ══ */
 const sections=document.querySelectorAll('section[id],div[id="sobre"]');
 const navLinks=document.querySelectorAll('.nav-link[data-section]');
@@ -1015,57 +1129,6 @@ const sectionObs=new IntersectionObserver(entries=>{
   });
 },{rootMargin:'-30% 0px -60% 0px'});
 document.querySelectorAll('section[id]').forEach(s=>sectionObs.observe(s));
-
-/* ══ TYPED EFFECT (native JS, no lib) ══ */
-const words=['FarmacêuTIco ','Desenvolvedor Full Stack', 'Data Advisor', 'Analista de Assuntos Regulatórios',];
-let wi=0,ci=0,deleting=false;
-const heroTitle=document.querySelector('.hero-title');
-
-function makeTypedSpan(){
-  const existing=heroTitle.querySelector('.typed-line');
-  if(!existing){
-    const line=document.createElement('div');
-    line.className='typed-line';
-    line.innerHTML='<span class="typed-word italic"></span><span class="typed-cursor"></span>';
-    heroTitle.insertAdjacentElement('afterend',line);
-    heroTitle.parentNode.insertBefore(line,heroTitle.nextSibling);
-  }
-}
-
-function typeLoop(){
-  const wordEl=document.querySelector('.typed-word');
-  if(!wordEl)return;
-  const word=words[wi];
-  if(!deleting){
-    wordEl.textContent=word.substring(0,ci+1);
-    ci++;
-    if(ci===word.length){deleting=true;setTimeout(typeLoop,1800);return}
-  } else {
-    wordEl.textContent=word.substring(0,ci-1);
-    ci--;
-    if(ci===0){deleting=false;wi=(wi+1)%words.length;setTimeout(typeLoop,400);return}
-  }
-  setTimeout(typeLoop,deleting?50:70);
-}
-
-window.addEventListener('load',()=>{
-  makeTypedSpan();
-  typeLoop();
-});
-
-/* ══ SKILL BARS ══ */
-const skillObs=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{
-    if(e.isIntersecting){
-      e.target.querySelectorAll('.skill-fill').forEach(b=>{
-        setTimeout(()=>b.style.width=b.dataset.pct+'%',100);
-      });
-      skillObs.unobserve(e.target);
-    }
-  });
-},{threshold:0.2});
-const sg=document.getElementById('skillsGrid');
-if(sg)skillObs.observe(sg);
 
 /* ══ GITHUB PROJECTS ══ */
 const GH_USER='Diorgerb';
@@ -1105,7 +1168,7 @@ async function loadRepos(force=false){
   }catch(err){
     statusEl.textContent='Erro de conexão';
     grid.innerHTML=`<div class="gh-error">
-      <svg style="width:32px;height:32px;color:var(--amber);margin:0 auto 12px;display:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <svg style="width:32px;height:32px;color:var(--amber);margin:0 auto 12px;display:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
       <div style="margin-bottom:12px">Não foi possível carregar os repositórios.</div>
       <a href="https://github.com/${GH_USER}" target="_blank" class="btn btn-ghost btn-sm" style="display:inline-flex;margin:0 auto">Ver no GitHub ↗</a>
     </div>`;
@@ -1133,8 +1196,8 @@ function render(repos){
     const forks=repo.forks_count||0;
     const updated=new Date(repo.updated_at).toLocaleDateString('pt-BR',{month:'short',year:'numeric'});
 
-    return `<div class="proj-card${isFeatured?' featured':''}" style="${isFeatured?'border-color:rgba(61,123,255,.3);background:rgba(61,123,255,.05)':''}">
-      ${isFeatured?'<div style="font-family:var(--mono);font-size:.58rem;color:var(--blue-l);margin-bottom:8px;letter-spacing:1px">★ DESTAQUE</div>':''}
+    return `<div class="proj-card${isFeatured?' featured':''}">
+      
       <div class="proj-name">${name}</div>
       <p class="proj-desc">${desc}</p>
       <div class="proj-meta">
@@ -1145,18 +1208,17 @@ function render(repos){
       </div>
       <div class="proj-links">
         <a href="${repo.html_url}" target="_blank" class="proj-link" onclick="event.stopPropagation()">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
           Código
         </a>
         ${repo.homepage?`<a href="${repo.homepage}" target="_blank" class="proj-link demo" onclick="event.stopPropagation()">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
           Demo
         </a>`:''}
       </div>
     </div>`;
   }).join('');
 
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 }
 
 loadRepos();
