@@ -92,7 +92,6 @@ img{display:block;max-width:100%;object-fit:cover}
   letter-spacing:1px;padding:3px 10px;border-radius:100px;margin-top:10px;
 }
 .live-dot{width:5px;height:5px;border-radius:50%;background:var(--green);animation:blink 2s ease-in-out infinite;flex-shrink:0}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
 
 /* nav links */
 .sidebar-nav{padding:20px 16px;flex:1}
@@ -106,7 +105,7 @@ img{display:block;max-width:100%;object-fit:cover}
   display:flex;align-items:center;gap:10px;
   padding:10px 12px;border-radius:7px;
   font-size:.82rem;font-weight:500;color:var(--muted);
-  transition:all .2s;cursor:pointer;position:relative;
+  transition:color .16s ease,border-color .16s ease,background-color .16s ease;cursor:pointer;position:relative;
 }
 .nav-link:hover,.nav-link.active{background:rgba(255,255,255,.05);color:var(--white)}
 .nav-link.active::before{
@@ -125,7 +124,7 @@ img{display:block;max-width:100%;object-fit:cover}
   width:34px;height:34px;border-radius:7px;
   background:var(--panel);border:1px solid var(--border);
   display:flex;align-items:center;justify-content:center;
-  color:var(--muted);transition:all .2s;
+  color:var(--muted);transition:color .16s ease,border-color .16s ease,background-color .16s ease;
 }
 .soc-btn:hover{background:var(--blue);color:var(--white);border-color:var(--blue)}
 .soc-btn svg{width:15px;height:15px}
@@ -160,13 +159,6 @@ img{display:block;max-width:100%;object-fit:cover}
   padding:80px 60px 72px;
   position:relative;overflow:hidden;
 }
-.hero-grid-bg{
-  position:absolute;inset:0;pointer-events:none;
-  background-image:linear-gradient(rgba(61,123,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(61,123,255,.05) 1px,transparent 1px);
-  background-size:80px 80px;
-  mask-image:radial-gradient(ellipse 70% 80% at 80% 50%,black 0%,transparent 100%);
-}
-.hero-glow{position:absolute;right:0;top:-10%;width:60%;height:120%;border-radius:50%;background:radial-gradient(circle,rgba(61,123,255,.09) 0%,transparent 65%);pointer-events:none}
 .hero-inner{max-width:860px;position:relative;z-index:1}
 .hero-pre{
   display:inline-flex;align-items:center;gap:8px;
@@ -182,17 +174,6 @@ img{display:block;max-width:100%;object-fit:cover}
 }
 .hero-title .italic{font-style:italic;color:var(--blue-l);font-weight:300}
 .hero-title .period{color:var(--blue)}
-.typed-wrap{
-  display:inline-flex;align-items:center;gap:0;
-  font-family:var(--serif);font-style:italic;color:var(--blue-l);font-weight:300;
-}
-.typed-cursor{
-  display:inline-block;width:3px;height:.85em;background:var(--blue);
-  margin-left:4px;vertical-align:middle;
-  animation:cur .8s ease-in-out infinite;
-}
-@keyframes cur{0%,100%{opacity:1}50%{opacity:0}}
-.hero-rule{width:52px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:1px;margin:28px 0}
 .hero-desc{font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.85;margin-bottom:36px}
 .hero-desc strong{color:var(--light);font-weight:500}
 .hero-btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
@@ -301,13 +282,7 @@ img{display:block;max-width:100%;object-fit:cover}
   padding:24px;display:flex;flex-direction:column;gap:12px;
   transition:all .25s var(--ease);cursor:pointer;position:relative;overflow:hidden;
 }
-.proj-card::after{
-  content:'';position:absolute;top:0;left:0;right:0;height:1px;
-  background:linear-gradient(90deg,transparent,var(--blue),var(--cyan),transparent);
-  opacity:0;transition:opacity .3s;
-}
 .proj-card:hover{border-color:rgba(61,123,255,.3);transform:translateY(-3px);box-shadow:0 12px 36px rgba(0,0,0,.35)}
-.proj-card:hover::after{opacity:1}
 .proj-name{
   font-family:var(--serif);font-size:.95rem;font-weight:700;
   color:var(--white);letter-spacing:-.01em;
@@ -323,7 +298,7 @@ img{display:block;max-width:100%;object-fit:cover}
   font-family:var(--mono);font-size:.62rem;font-weight:500;
   padding:5px 12px;border-radius:5px;
   border:1px solid var(--border2);color:var(--muted);
-  transition:all .2s;
+  transition:color .16s ease,border-color .16s ease,background-color .16s ease;
 }
 .proj-link:hover{color:var(--white);border-color:var(--blue-l);background:rgba(61,123,255,.08)}
 .proj-link.demo{border-color:rgba(0,200,150,.25);color:var(--green)}
@@ -353,16 +328,13 @@ img{display:block;max-width:100%;object-fit:cover}
 .skill-item{}
 .skill-label{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
 .skill-name{font-size:.8rem;font-weight:500;color:var(--light)}
-.skill-pct{font-family:var(--mono);font-size:.62rem;color:var(--muted)}
-.skill-bar{height:3px;background:rgba(255,255,255,.06);border-radius:2px;overflow:hidden}
-.skill-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0;transition:width 1.2s var(--ease)}
 
 .skill-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px}
 .sk-tag{
   font-family:var(--mono);font-size:.62rem;
   color:var(--muted);background:rgba(255,255,255,.04);
   border:1px solid var(--border);padding:4px 10px;border-radius:5px;
-  transition:all .2s;
+  transition:color .16s ease,border-color .16s ease,background-color .16s ease;
 }
 .sk-tag:hover{color:var(--blue-l);border-color:rgba(61,123,255,.3);background:rgba(61,123,255,.06)}
 
@@ -389,7 +361,7 @@ img{display:block;max-width:100%;object-fit:cover}
 .contact-card{
   background:var(--panel);border:1px solid var(--border);border-radius:10px;
   padding:22px 24px;display:flex;align-items:center;gap:14px;
-  transition:all .2s;
+  transition:color .16s ease,border-color .16s ease,background-color .16s ease;
 }
 .contact-card:hover{border-color:rgba(61,123,255,.3);transform:translateY(-2px)}
 .contact-ico{
@@ -704,7 +676,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--blue-l);outline-off
             Ver projetos
           </a>
           <a href="#contato" class="btn btn-ghost">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2-2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
             Entrar em contato
           </a>
         </div>
